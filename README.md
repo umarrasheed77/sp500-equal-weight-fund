@@ -60,15 +60,3 @@ A sophisticated quantitative finance tool that builds a realistic **Equal-Weight
 
 ---
 
-## 📝 Disclaimer
-
-*This project is for educational purposes only. Past performance is not indicative of future results. Always consult with a certified financial advisor before making investment decisions.*
-
----
-
-## 📄 License
-
-Distributed under the MIT License. See `LICENSE` for more information.
-
----
-**Developed with ❤️ for Quantitative Finance enthusiasts.**
